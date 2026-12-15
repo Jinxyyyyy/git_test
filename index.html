@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git Practice Tasks</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">A LITTLE PRACTICE PROJECT</p>
+    <h1>Things to do</h1>
+    <p>Add a task, check it off, and make this project your own.</p>
+
+    <form id="task-form">
+      <label class="sr-only" for="task-title">New task</label>
+      <input id="task-title" maxlength="100" placeholder="What needs doing?" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <p id="message" role="status" aria-live="polite"></p>
+    <ul id="tasks" aria-label="Tasks"></ul>
+    <p class="note">Tasks are stored in memory and reset when the server restarts.</p>
+  </main>
+</body>
+</html>
